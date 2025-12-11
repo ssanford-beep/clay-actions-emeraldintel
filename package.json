@@ -1,0 +1,7 @@
+{
+  "name": "clay-actions-emeraldintel",
+  "version": "1.0.0",
+  "description": "Action package for grading profiles in Clay (EmeraldIntel / Cannabiz Media).",
+  "main": "src/index.js",
+  "license": "MIT"
+}
